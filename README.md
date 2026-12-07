@@ -10,7 +10,7 @@ Contents:
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;Flow-deflection.ipynb (the notebook)
 </p><p>
-&nbsp;&nbsp;&nbsp;&nbsp;TAshwell-Kendrick.csv  (data scraped from the following paper:) 
+&nbsp;&nbsp;&nbsp;&nbsp;Ashwell-Kendrick.csv  (data scraped from the following paper:) 
 </p>
 P. A. Ashwell, J. E. Kendrick, Y. Lavallée, B. M. Kennedy, K.-U. Hess, F. W. von Aulock, F. B. Wadsworth, J. Vasseur, D. B. Dingwell, 2015.
 "Permeability of compacting porous lavas," _JGR Solid Earth_
